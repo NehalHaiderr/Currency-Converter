@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div id="container">
+        <h1 id="heading-1">Currency Converter</h1>
+        <form>
+            <div class="amount">
+                <label for="amount-input" class="label">Enter Amount:</label>
+                <input type="number" id="amount-input" value="1" min="1">
+            </div>
+            <div class="dropdown">
+                <div class="from">
+                    <p class="label">From:</p>
+                    <img class="flags" src="https://flagsapi.com/BH/shiny/64.png" alt="flag-of-country">
+                    <select name="currency" class="currency-selector">
+                        <option value="BHD" selected>BHD</option>
+                    </select>
+                </div>
+                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                <div class="to">
+                    <p class="label">To:</p>
+                    <img class="flags" src="https://flagsapi.com/IN/shiny/64.png" alt="flag-of-country">
+                    <select name="currency" class="currency-selector">
+                        <option value="INR" selected>INR</option>
+                    </select>
+                </div>
+            </div>
+            <div>
+                <p class="msg">1 BHD = 235.85 INR</p>
+            </div>
+            <button id="convert-btn" type="submit">Get Exchange Rate</button>
+        </form>
+    </div>
+    <script src="countryCodes.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
