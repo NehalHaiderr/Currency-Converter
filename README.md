@@ -33,7 +33,7 @@ A simple, responsive Currency Converter web app built with HTML, CSS, and JavaSc
 
 ## API
 
-Exchange rates are fetched from [Fawaz Ahmed's Currency API](https://github.com/fawazahmed0/currency-api).
+Exchange rates are fetched from [Fawaz Ahmed's Currency API](https://github.com/fawazahmed0/exchange-api).
 
 ---
 
